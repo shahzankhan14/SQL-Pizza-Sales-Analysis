@@ -2,7 +2,7 @@
 
 An end-to-end relational SQL case study analyzing **21,350 orders** and **49,574 pizzas** across **358 active sales dates** (Jan–Dec 2015) from the Maven Analytics *Pizza Place Sales* dataset.
 
-📄 **[View Full 14-Slide Case Study Presentation (PDF)](./Pizza_Sales_Operations_Analysis.pdf)**
+📄 **[View Full 14-Slide Case Study Presentation (PDF)]("C:\Users\shahzan\OneDrive\Documents\Data_Analytics\02 Projects\SQL_Projects\Sql_Pizza_sales_Project\Pizza Sales & Kitchen Operations Analysis.pdf")**
 
 ---
 
